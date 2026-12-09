@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Kathy's Home Page</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='10,28 16,6 30,20' fill='%23f59e0b' stroke='%231e293b' stroke-width='3' stroke-linejoin='round'/%3E%3Cpolygon points='54,28 48,6 34,20' fill='%23f59e0b' stroke='%231e293b' stroke-width='3' stroke-linejoin='round'/%3E%3Cpolygon points='15,24 18,11 26,19' fill='%23fda4af'/%3E%3Cpolygon points='49,24 46,11 38,19' fill='%23fda4af'/%3E%3Cellipse cx='32' cy='38' rx='24' ry='20' fill='%23f59e0b' stroke='%231e293b' stroke-width='3'/%3E%3Ccircle cx='23' cy='34' r='3.5' fill='%231e293b'/%3E%3Ccircle cx='41' cy='34' r='3.5' fill='%231e293b'/%3E%3Ccircle cx='24' cy='33' r='1.2' fill='%23ffffff'/%3E%3Ccircle cx='42' cy='33' r='1.2' fill='%23ffffff'/%3E%3Cpolygon points='29,40 35,40 32,44' fill='%23f43f5e'/%3E%3Cpath d='M25,47 Q28.5,51 32,45 Q35.5,51 39,47' fill='none' stroke='%231e293b' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='6' y1='38' x2='17' y2='40' stroke='%231e293b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='6' y1='45' x2='17' y2='44' stroke='%231e293b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='58' y1='38' x2='47' y2='40' stroke='%231e293b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='58' y1='45' x2='47' y2='44' stroke='%231e293b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #f3f5f8;
+      color: #111827;
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 18px;
+      text-align: center;
+      color: #0f172a;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin: 28px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 3px solid #cbd5e1;
+      color: #0f172a;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 2px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .big-text {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 4px 0;
+    }
+
+    .medium-text {
+      font-size: 1.2rem;
+      margin: 4px 0;
+    }
+
+    .btn-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 620px) {
+      .btn-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    a.big-btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-height: 76px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #ffffff;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+
+    a.big-btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-sub {
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-top: 4px;
+      opacity: 0.95;
+    }
+
+    .btn-blue { background-color: #1d4ed8; }
+    .btn-green { background-color: #15803d; }
+    .btn-teal { background-color: #0f766e; }
+    .btn-navy { background-color: #1e293b; }
+    .btn-purple { background-color: #6d28d9; }
+
+    .note-box {
+      background-color: #fef3c7;
+      border: 2px solid #d97706;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #78350f;
+    }
+
+    .inline-call-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 18px;
+      background-color: #15803d;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.25rem;
+      font-weight: 800;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Kathy's Quick Links &amp; Contacts</h1>
+
+    <!-- WEBSITES -->
+    <h2>Websites</h2>
+    <div class="btn-grid">
+      <a class="big-btn btn-blue" href="https://myhealthonline.sccgov.org/MyChart/Authentication/Login" target="_blank" rel="noopener">
+        MyChart Health Portal
+        <span class="btn-sub">Santa Clara Valley Health</span>
+      </a>
+
+      <a class="big-btn btn-green" href="https://benefitscal.com/Public/login?lang=en" target="_blank" rel="noopener">
+        BenefitsCal Login
+        <span class="btn-sub">CalFresh &amp; Medi-Cal</span>
+      </a>
+
+      <a class="big-btn btn-teal" href="https://www.anthem.com/account-login/" target="_blank" rel="noopener">
+        Anthem Login
+        <span class="btn-sub">Health Plan Account</span>
+      </a>
+
+      <a class="big-btn btn-navy" href="https://mail.google.com/" target="_blank" rel="noopener">
+        Gmail
+        <span class="btn-sub">Check &amp; Send Email</span>
+      </a>
+
+      <a class="big-btn btn-purple" href="https://messages.google.com/web" target="_blank" rel="noopener">
+        Text Messages
+        <span class="btn-sub">Read &amp; Reply on Laptop</span>
+      </a>
+    </div>
+
+    <!-- HEALTH PROVIDERS -->
+    <h2>Health Providers</h2>
+
+    <div class="card">
+      <div class="big-text">Anthem Santa Clara Valley Health</div>
+      <div class="medium-text">660 S Fair Oaks Ave, Sunnyvale, CA 94086</div>
+      <a class="inline-call-btn" href="tel:4088855000">Call: (408) 885-5000</a>
+    </div>
+
+    <div class="card">
+      <div class="big-text">Western Dental</div>
+      <div class="medium-text">2825 El Camino Real, Santa Clara, CA 95051</div>
+      <a class="inline-call-btn" href="tel:4083434170">Call: (408) 343-4170</a>
+    </div>
+
+    <div class="note-box">
+      Note: From the motel phone, dial 9 for an outside dial tone, and then the number.
+    </div>
+  </div>
+</body>
+</html>
